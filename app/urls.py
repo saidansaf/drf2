@@ -1,6 +1,11 @@
 from rest_framework.routers import DefaultRouter
-from .views import PostViewSet
+from .views import UserViewSet, CategoryViewSet, ProductViewSet
 
 router = DefaultRouter()
-router.register('posts', PostViewSet)
+
+router.register('users', UserViewSet)
+router.register('categories', CategoryViewSet)
+router.register('products', ProductViewSet)
+
 urlpatterns = router.urls
+

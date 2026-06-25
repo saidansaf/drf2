@@ -1,7 +1,20 @@
 from rest_framework import serializers
-from .models import Post
+from .models import Product, Category, User
 
-class PostSerializer(serializers.ModelSerializer):
+
+class UserSerializer(serializers.ModelSerializer):
     class Meta:
-        model = Post
-        fields = ['__all__']
+        model = User
+        fields = '__all__'
+
+
+class CategorySerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Category
+        fields = '__all__'
+
+
+class ProductSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Product
+        fields = '__all__'
